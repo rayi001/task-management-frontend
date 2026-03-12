@@ -32,8 +32,8 @@ TaskSphere is a modern task management application with a Django REST Framework 
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd task-manager-frontend
+git clone https://github.com/rayi001/task-management-frontend.git
+cd task-management-frontend
 ```
 
 2. Install dependencies:
@@ -126,3 +126,11 @@ npm run build
 2. Deploy the `dist` folder to your web server or hosting platform.
 
 3. Ensure the API base URL is updated for production environment.
+
+## Related Repositories
+
+- **Backend**: https://github.com/rayi001/task-management-backend
+
+## License
+
+This project is licensed under the MIT License.
